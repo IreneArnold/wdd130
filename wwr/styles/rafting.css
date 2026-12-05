@@ -214,7 +214,6 @@ form fieldset legend {
     grid-column: 1;
     grid-row: 1 / span 3;
     float: left;
-    /* ensures reliable grid placement across browsers */
     font-weight: bold;
     padding: 0;
 }
@@ -273,3 +272,180 @@ form button[type="submit"]:hover {
     margin-top: 0.5rem;
     font-weight: bold;
 }
+.hero {
+    position: relative;
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-msg {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+.cta-button {
+    position: absolute;
+    bottom: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #e67e22;
+    color: #ffffff;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.newsletter {
+    background-color: #f4f4f4;
+    padding: 2rem;
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 800px;
+    border-radius: 8px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.newsletter input {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.newsletter button {
+    padding: 0.5rem 1.5rem;
+    background-color: #005f73;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.company-intro {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    text-align: center;
+    line-height: 1.6;
+}
+.trips-equipment {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-left: 6px solid #f59331;
+    border-right: 6px solid #f59331; 
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+}
+
+.trips-equipment h2 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.equipment-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.equipment-box h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.equipment-box ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    line-height: 1.6;
+}
+
+.trips-cta {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #f4f4f4;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.trip-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.trips-table-section {
+    margin: 2.5rem 0;
+}
+
+.trips-table-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.trips-table-section th,
+.trips-table-section td {
+    border: 1px solid #ccc;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.trips-table-section th {
+    background-color: #f59331;
+    color: #000;
+}
+.trips-table-section h2 {
+    text-align: center;
+}
+
